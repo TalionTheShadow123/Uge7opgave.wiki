@@ -1,4 +1,10 @@
 # SQL
 
 ## Stored Procedures  
-Hvad er et Stored Procedure? Et Stored Procedure er en gruppe statements kombineret under et navn, ligesom en Method i C# bliver det compilet og kan bruges igen og igen
+Et Stored Procedure er en gruppe statements kombineret under et navn, ligesom en Method i C# bliver det compilet og kan bruges igen og igen
+```
+CREATE PROCEDURE SelectAllCustomers @City nvarchar(30)
+AS
+SELECT * FROM Customers WHERE City = @City
+GO;
+```
